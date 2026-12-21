@@ -32,8 +32,10 @@ The program accepts two endpoints as input and displays a straight line between 
 
 ### Sample Output
 <!-- Insert your output screenshot here -->
+<img width="473" height="92" alt="image" src="https://github.com/user-attachments/assets/d89aa4ec-42c9-4c64-8c39-63b3439aed75" />
 
-![Bresenham Line Drawing Output](output.png)
+<img width="599" height="470" alt="image" src="https://github.com/user-attachments/assets/b59efc5d-4229-43a7-b7ce-e7b66e393aaf" />
+
 
 ## Technologies Used
 - C Programming
