@@ -29,6 +29,14 @@ Given two endpoints:
    - Increment x and y using `xInc` and `yInc`.
 7. Display the generated line and wait for a key press.
 
+## Sample Output
+
+<img width="667" height="139" alt="image" src="https://github.com/user-attachments/assets/85abaf42-439a-410b-8fe9-b3c61c773036" />
+
+
+<img width="599" height="469" alt="image" src="https://github.com/user-attachments/assets/c3e28ee4-10f8-4b0b-84bd-9a4c4d9d4c0a" />
+
+
 ## Implementation Details
 
 The program uses the following functions:
