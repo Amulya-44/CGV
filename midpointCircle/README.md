@@ -8,7 +8,7 @@ The **Midpoint Circle Drawing Algorithm** is a raster-based circle drawing algor
 
 
 
-The algorithm uses the \*\*8-way symmetry of a circle\*\*, calculating points in one octant and reflecting them into the remaining seven octants.
+The algorithm uses the **8-way symmetry of a circle**, calculating points in one octant and reflecting them into the remaining seven octants.
 
 
 
@@ -40,19 +40,19 @@ Given:
 
 3. Repeat while `x <= y`:
 
-&#x20;   Plot the eight symmetric points of the circle using `putpixel()`.
+&#x20;   - Plot the eight symmetric points of the circle using `putpixel()`.
 
-&#x20;   Increment `x` by 1.
+&#x20;   - Increment `x` by 1.
 
-&#x20;  If `p < 0`:
+&#x20;   - If `p < 0`:
 
-&#x20;    Update the decision parameter: `p = p + 2\*x + 1`
+&#x20;   - Update the decision parameter: `p = p + 2\*x + 1`
 
-&#x20;   Otherwise:
+&#x20;   - Otherwise:
 
-&#x20;     Decrement `y` by 1.
+&#x20;   - Decrement `y` by 1.
 
-&#x20;     Update the decision parameter: `p = p + 2\*(x-y) + 1`
+&#x20;   - Update the decision parameter: `p = p + 2\*(x-y) + 1`
 
 4. Continue until `x > y`.
 
@@ -94,7 +94,7 @@ The program uses the following graphics functions:
 
 | Function | Purpose |
 
-|---|---|
+
 
 | `initgraph()` | Initializes the graphics environment. |
 
@@ -106,13 +106,13 @@ The program uses the following graphics functions:
 
 
 
-\## Complexity Analysis
+## Complexity Analysis
 
 
 
 | Complexity | Value |
 
-|---|---|
+
 
 | Time Complexity | O(r) |
 
@@ -160,7 +160,7 @@ git clone https://github.com/Amulya-44/CGV.git
 
 ```bash
 
-cd CGV
+cd CGV/midpointCircle
 
 ```
 
@@ -170,7 +170,7 @@ cd CGV
 
 ```bash
 
-g++ midpoint\_circle.cpp -o midpoint\_circle.exe -lbgi -lgdi32 -lcomdlg32 -luuid -loleaut32 -lole32
+g++ midpointcircle.cpp -o midpointcircle.exe -lbgi -lgdi32 -lcomdlg32 -luuid -loleaut32 -lole32
 
 ```
 
@@ -180,7 +180,7 @@ g++ midpoint\_circle.cpp -o midpoint\_circle.exe -lbgi -lgdi32 -lcomdlg32 -luuid
 
 ```bash
 
-./midpoint\_circle.exe
+./midpointcircle.exe
 
 ```
 
