@@ -1,10 +1,10 @@
-\# Midpoint Circle Drawing Algorithm
+# Midpoint Circle Drawing Algorithm
 
 
 
-\## Overview
+## Overview
 
-The \*\*Midpoint Circle Drawing Algorithm\*\* is a raster-based circle drawing algorithm used in Computer Graphics to generate a circle efficiently. It determines the closest pixels to the actual circle boundary using a decision parameter.
+The **Midpoint Circle Drawing Algorithm** is a raster-based circle drawing algorithm used in Computer Graphics to generate a circle efficiently. It determines the closest pixels to the actual circle boundary using a decision parameter.
 
 
 
@@ -12,53 +12,53 @@ The algorithm uses the \*\*8-way symmetry of a circle\*\*, calculating points in
 
 
 
-\## Algorithm
+## Algorithm
 
 
 
 Given:
 
-\- Centre of the circle: `(xc, yc)`
+- Centre of the circle: `(xc, yc)`
 
-\- Radius: `r`
-
-
-
-\### Steps
+- Radius: `r`
 
 
 
-1\. Initialize the starting point:
+### Steps
+
+
+
+1  . Initialize the starting point:
 
 &#x20;  - `x = 0`
 
 &#x20;  - `y = r`
 
-2\. Initialize the decision parameter:
+2. Initialize the decision parameter:
 
 &#x20;  - `p = 1 - r`
 
-3\. Repeat while `x <= y`:
+3. Repeat while `x <= y`:
 
-&#x20;  - Plot the eight symmetric points of the circle using `putpixel()`.
+&#x20;   Plot the eight symmetric points of the circle using `putpixel()`.
 
-&#x20;  - Increment `x` by 1.
+&#x20;   Increment `x` by 1.
 
-&#x20;  - If `p < 0`:
+&#x20;  If `p < 0`:
 
-&#x20;    - Update the decision parameter: `p = p + 2\*x + 1`
+&#x20;    Update the decision parameter: `p = p + 2\*x + 1`
 
-&#x20;  - Otherwise:
+&#x20;   Otherwise:
 
-&#x20;    - Decrement `y` by 1.
+&#x20;     Decrement `y` by 1.
 
-&#x20;    - Update the decision parameter: `p = p + 2\*(x-y) + 1`
+&#x20;     Update the decision parameter: `p = p + 2\*(x-y) + 1`
 
-4\. Continue until `x > y`.
+4. Continue until `x > y`.
 
 
 
-\## 8-Way Symmetry
+## 8-Way Symmetry
 
 
 
@@ -66,25 +66,25 @@ For every calculated point `(x, y)`, the following eight symmetric points are pl
 
 
 
-\- `(xc + x, yc + y)`
+- `(xc + x, yc + y)`
 
-\- `(xc - x, yc + y)`
+- `(xc - x, yc + y)`
 
-\- `(xc + x, yc - y)`
+- `(xc + x, yc - y)`
 
-\- `(xc - x, yc - y)`
+- `(xc - x, yc - y)`
 
-\- `(xc + y, yc + x)`
+- `(xc + y, yc + x)`
 
-\- `(xc - y, yc + x)`
+- `(xc - y, yc + x)`
 
-\- `(xc + y, yc - x)`
+- `(xc + y, yc - x)`
 
-\- `(xc - y, yc - x)`
+- `(xc - y, yc - x)`
 
 
 
-\## Implementation Details
+## Implementation Details
 
 
 
@@ -120,33 +120,33 @@ The program uses the following graphics functions:
 
 
 
-\## Advantages
+## Advantages
 
-\- Uses integer arithmetic, making it computationally efficient.
+- Uses integer arithmetic, making it computationally efficient.
 
-\- Exploits 8-way symmetry to reduce calculations.
+- Exploits 8-way symmetry to reduce calculations.
 
-\- Avoids complex floating-point calculations.
+- Avoids complex floating-point calculations.
 
-\- Produces an efficient raster representation of a circle.
-
-
-
-\## Technologies Used
-
-\- C / C++
-
-\- Graphics Library (`graphics.h`)
-
-\- GCC / MinGW Compiler
+- Produces an efficient raster representation of a circle.
 
 
 
-\## How to Run
+## Technologies Used
+
+- C / C++
+
+- Graphics Library (`graphics.h`)
+
+- GCC / MinGW Compiler
 
 
 
-\### 1. Clone the repository
+## How to Run
+
+
+
+### 1. Clone the repository
 
 ```bash
 
@@ -156,7 +156,7 @@ git clone https://github.com/Amulya-44/CGV.git
 
 
 
-\### 2. Navigate to the project directory
+### 2. Navigate to the project directory
 
 ```bash
 
@@ -166,7 +166,7 @@ cd CGV
 
 
 
-\### 3. Compile the program
+### 3. Compile the program
 
 ```bash
 
@@ -176,7 +176,7 @@ g++ midpoint\_circle.cpp -o midpoint\_circle.exe -lbgi -lgdi32 -lcomdlg32 -luuid
 
 
 
-\### 4. Execute the program
+### 4. Execute the program
 
 ```bash
 
@@ -186,13 +186,13 @@ g++ midpoint\_circle.cpp -o midpoint\_circle.exe -lbgi -lgdi32 -lcomdlg32 -luuid
 
 
 
-\*\*Note:\*\* WinBGIm must be properly installed and configured with your MinGW compiler.
+**Note:** WinBGIm must be properly installed and configured with your MinGW compiler.
 
 
 
-\## Author
+## Author
 
-\*\*Amulya Shrestha (082BCT010)\*\*
+**Amulya Shrestha (082BCT010)**
 
 
 
@@ -202,9 +202,9 @@ IOE, Pulchowk Campus
 
 
 
-\---
 
 
 
-\*Computer Graphics and Visualization (CGV) – Circle Drawing Algorithm Implementation.\*
+
+*Computer Graphics and Visualization (CGV) – Circle Drawing Algorithm Implementation.*
 
